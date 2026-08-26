@@ -1,72 +1,110 @@
-# VELOOP Rewards Banners
+# VELOOP Rewards - Rewards & Engagement Banner Redesign
 
-A premium, responsive frontend redesign for five VELOOP Rewards promotional experiences: Refer & Earn, Swap Center, Bonus VEs, Captcha Tasks, and Exchange Center.
+A premium, responsive redesign of five promotional banners for the VELOOP Rewards platform.
+
+## Banner list
+
+1. Refer & Earn
+2. Swap Center
+3. Captcha Tasks
+4. Exchange Center
+5. Bonus VEs
 
 ## Features
 
-- Five visually distinct, full-width responsive banners
-- Premium fintech palette built around `#161827`
-- Original CSS illustrations that immediately explain each feature
-- Subtle coin, progress, swap, hover, focus, and entrance interactions
-- Accessible CTA buttons, labels, keyboard focus states, and reduced-motion support
-- Clear distinction between balance conversion (Swap Center) and reward redemption (Exchange Center)
-- No unapproved fixed reward amounts
+- Five full-width, visually distinct promotional banners
+- Premium fintech palette based on `#161827`
+- Approved feature illustrations with optimized WebP assets
+- Responsive desktop, tablet and mobile layouts
+- Meaningful CTA buttons with hover, active and keyboard focus states
+- Subtle floating, shine, particle and card-hover animations
+- Accessible labels and reduced-motion support
+- No unapproved fixed reward claims
 
-## Technology
+## Technology stack
 
-- React 19 with React Hooks
-- TypeScript
-- Vite / Vinext
+- React.js
+- Vite
+- Bootstrap 5
 - CSS Modules
-- Tailwind build integration for global style processing
-- Custom lightweight SVG and CSS visuals
+- React Hooks
+- React Icons
+- Lucide React
 
-## Development
+## Installation
 
 ```bash
 npm install
 npm run dev
 ```
 
-Production checks:
+Open the local URL printed by Vite, normally `http://localhost:5173`.
+
+## Production build
 
 ```bash
-npm run lint
 npm run build
-npm run validate:artifact
+npm run preview
 ```
 
-## Structure
+## Folder structure
 
 ```text
-app/
-  globals.css
-  layout.tsx
-  page.tsx
-components/
-  RewardBanner/
-    RewardBanner.tsx
+src/
+  components/
+    RewardBanner.jsx
     RewardBanner.module.css
+  data/
+    banners.js
+  styles/
+    global.css
+  App.jsx
+  App.module.css
+  main.jsx
 public/
+  approved/
 ```
-
-The shared `RewardBanner` component accepts the feature copy, CTA, theme and illustration type as configuration. Each feature retains its own visual identity.
 
 ## Responsive design
 
-- Desktop: 430px banner height
-- Tablet: 440px banner height
-- Mobile: 500px stacked banner height
-- Every banner uses 100% of its responsive content container
+- Desktop banner height: 430px
+- Tablet banner height: 440px
+- Mobile banner height: 500px
+- All banners use 100% of the available parent width
 
-## Animations
+## Animation details
 
-Animations use CSS transforms and opacity for good performance. `prefers-reduced-motion` is respected. The page contains no videos, heavy particle systems, or oversized image assets.
+Animations use lightweight CSS transforms and opacity. Each banner includes floating artwork, a restrained shine, background particles, hover elevation and CTA feedback. `prefers-reduced-motion` is supported.
 
-## Demo and repository
+## Screenshots
 
-- Live demo: add the final deployment URL here
-- GitHub: add the final repository URL here
+### Refer & Earn
+
+![Refer & Earn banner](public/approved/invite-friends.webp)
+
+### Swap Center
+
+![Swap Center banner](public/approved/swap-center.webp)
+
+### Captcha Tasks
+
+![Captcha Tasks banner](public/approved/captcha-tasks.webp)
+
+### Exchange Center
+
+![Exchange Center banner](public/approved/exchange-center.webp)
+
+### Bonus VEs
+
+![Bonus VEs banner](public/approved/bonus-ves.webp)
+
+## Live demo
+
+https://veloop-rewards-banners.vercel.app
+
+## GitHub repository
+
+https://github.com/tulasiyenni22-glitch/veloop-rewards-banners
 
 ## Author
 
